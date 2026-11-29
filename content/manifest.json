@@ -7995,10 +7995,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1129-osnova-noon.jpg",
    "slot_start": "2026-11-29T12:00:00+02:00",
    "slot_end": "2026-11-29T17:45:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-11-29T12:05:28.963204+02:00",
+   "ig_media_id": "18150947362602297",
+   "error": null,
+   "fb_story_id": "1146994911454615"
   },
   {
    "id": "1129-osnova-evening",
