@@ -7966,11 +7966,12 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1129-osnova-dawn.jpg",
    "slot_start": "2026-11-29T07:00:00+02:00",
    "slot_end": "2026-11-29T09:45:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
+   "status": "published",
+   "published_at": "2026-11-29T07:08:43.480533+02:00",
+   "ig_media_id": "18095016707292529",
    "error": "Graph API 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Не вдалося отримати медіафайл за URI: https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/med",
-   "tries": 1
+   "tries": 1,
+   "fb_story_id": "1145178538114784"
   },
   {
    "id": "1129-osnova-morning",
