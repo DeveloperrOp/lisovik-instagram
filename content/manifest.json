@@ -7969,7 +7969,8 @@
    "status": "approved",
    "published_at": null,
    "ig_media_id": null,
-   "error": null
+   "error": "Graph API 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Не вдалося отримати медіафайл за URI: https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/med",
+   "tries": 1
   },
   {
    "id": "1129-osnova-morning",
