@@ -8042,6 +8042,84 @@
    "ig_media_id": "18379541842214123",
    "error": null,
    "fb_story_id": "1515041693875080"
+  },
+  {
+   "id": "1210-balzam-dawn",
+   "kind": "STORIES",
+   "theme": "Чай «Карпатський бальзам»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-dawn.jpg",
+   "slot_start": "2026-12-10T07:00:00+02:00",
+   "slot_end": "2026-12-10T09:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1210-balzam-morning",
+   "kind": "STORIES",
+   "theme": "Чай «Карпатський бальзам»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-morning.jpg",
+   "slot_start": "2026-12-10T10:00:00+02:00",
+   "slot_end": "2026-12-10T11:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1210-balzam-noon",
+   "kind": "STORIES",
+   "theme": "Чай «Карпатський бальзам»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-noon.jpg",
+   "slot_start": "2026-12-10T12:00:00+02:00",
+   "slot_end": "2026-12-10T17:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1210-balzam-evening",
+   "kind": "STORIES",
+   "theme": "Чай «Карпатський бальзам»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-evening.jpg",
+   "slot_start": "2026-12-10T18:00:00+02:00",
+   "slot_end": "2026-12-10T18:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1210-balzam-sell",
+   "kind": "STORIES",
+   "theme": "Чай «Карпатський бальзам»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-sell.jpg",
+   "slot_start": "2026-12-10T19:00:00+02:00",
+   "slot_end": "2026-12-10T19:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1210-balzam-night",
+   "kind": "STORIES",
+   "theme": "Лісовик",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-night.jpg",
+   "slot_start": "2026-12-10T20:00:00+02:00",
+   "slot_end": "2026-12-10T23:30:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
   }
  ]
 }
