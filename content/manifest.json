@@ -8510,6 +8510,84 @@
    "published_at": null,
    "ig_media_id": null,
    "error": null
+  },
+  {
+   "id": "1216-shiitake-dawn",
+   "kind": "STORIES",
+   "theme": "Гриби шиїтаке сушені",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1216-shiitake-dawn.jpg",
+   "slot_start": "2026-12-16T07:00:00+02:00",
+   "slot_end": "2026-12-16T09:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1216-shiitake-morning",
+   "kind": "STORIES",
+   "theme": "Гриби шиїтаке сушені",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1216-shiitake-morning.jpg",
+   "slot_start": "2026-12-16T10:00:00+02:00",
+   "slot_end": "2026-12-16T11:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1216-shiitake-noon",
+   "kind": "STORIES",
+   "theme": "Гриби шиїтаке сушені",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1216-shiitake-noon.jpg",
+   "slot_start": "2026-12-16T12:00:00+02:00",
+   "slot_end": "2026-12-16T17:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1216-shiitake-evening",
+   "kind": "STORIES",
+   "theme": "Гриби шиїтаке сушені",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1216-shiitake-evening.jpg",
+   "slot_start": "2026-12-16T18:00:00+02:00",
+   "slot_end": "2026-12-16T18:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1216-shiitake-sell",
+   "kind": "STORIES",
+   "theme": "Гриби шиїтаке сушені",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1216-shiitake-sell.jpg",
+   "slot_start": "2026-12-16T19:00:00+02:00",
+   "slot_end": "2026-12-16T19:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1216-shiitake-night",
+   "kind": "STORIES",
+   "theme": "Лісовик",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1216-shiitake-night.jpg",
+   "slot_start": "2026-12-16T20:00:00+02:00",
+   "slot_end": "2026-12-16T23:30:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
   }
  ]
 }
