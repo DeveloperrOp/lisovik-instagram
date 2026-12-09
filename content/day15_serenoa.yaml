@@ -42,7 +42,7 @@ thoughts:
     long branching trunk connecting them all
   claim: Скільки років живе сереноа
   why: Пальма розростається пагонами, які є її генетичними копіями, тобто клонами. Окремі стовбури у
-    Флориді живуть понад 500 років. А деяким клонам, за оцінкою вчених, понад 5000.
+    Флориді живуть понад 500 років. А деяким клонам, за оцінкою вчених, понад пʼять тисяч.
   source: florida.plantatlas.usf.edu Plant.aspx?id=2664 («some genets over 5,000 years» — Takahashi et al. 2011, Mol Ecol, doi 10.1111/j.1365-294X.2011.05212.x; «some ramets over 500 years» — Abrahamson 1995)
   card: {at: left}
 - key: w15-serenoa-evening
@@ -61,7 +61,9 @@ thoughts:
   topic: Пальма сереноа, екстракт
   slot: sell
   layout: sell
-  subject: around the jar lie paper fan leaves and a small cluster of dark ripe palm fruits
+  subject: the jar stands on a paper ledge in the UPPER HALF of the frame, its base clearly above the
+    middle of the frame, with paper fan leaves and a small cluster of dark, almost black palm fruits
+    around it; the whole lower half of the frame is plain cream paper with nothing on it
   claim: 'Капсула сереноа: два інгредієнти'
   why: Екстракт плодів пальми й рослинна оболонка з целюлози — HPMC. Жирних кислот в екстракті — до 45%.
   do: Обери банку на місяць або на два
@@ -76,4 +78,4 @@ offer:
   extra: Капсул у банці — 60 або 120|Одна капсула — 0,6 г|Жирних кислот — до 45%
   do: Обидві банки — у шапці профілю
   source: 'каталог 09.12.2026: LIS-N452046/N452059 у наявності'
-  card: {at: bottom, dark: true}
+  card: {at: bottom, dark: true, y: 190}

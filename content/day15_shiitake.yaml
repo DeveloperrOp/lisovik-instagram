@@ -14,11 +14,12 @@ thoughts:
   topic: Гриби шиїтаке сушені
   slot: dawn
   layout: scene
-  subject: an evergreen forest of tall shii trees at dawn on a misty Japanese hillside, with chestnut-like
-    nuts in spiky cups on a branch in the foreground and a few brown shiitake growing on a fallen log
+  subject: an evergreen forest of broad-leaved shii trees at dawn on a misty Japanese hillside — dense
+    rounded dark-green leafy crowns, NOT pines, NOT firs — with chestnut-like nuts in spiky cups on a
+    leafy branch in the foreground and a few smooth brown shiitake growing on a fallen log
   claim: Що ховається в імені шиїтаке
-  why: Японське «сії» — це вічнозелене дерево, а «таке» означає «гриб». На його стовбурах цей гриб і
-    росте в природі. Горішки сії теж їстівні — їх варять або смажать.
+  why: Японське «сії» — це вічнозелене дерево, а «таке» означає «гриб». У природі цей гриб часто росте
+    саме на його стовбурах. Горішки сії теж їстівні — їх варять або смажать.
   source: en.wikipedia.org Castanopsis cuspidata; smallfarms.cornell.edu shiitake basics
   card: {at: bottom}
 - key: w15-shiitake-morning
@@ -26,7 +27,8 @@ thoughts:
   slot: morning
   layout: hero
   subject: the pouch stands on a dark wooden board beside an oak log with drilled holes, brown shiitake
-    growing out of the holes and water dripping from the log
+    growing out of the holes and water dripping from the log; every mushroom cap is smooth plain brown
+    with NO dots, NO speckles, NO spots and NO ring on the stem
   claim: Як «будять» шиїтаке на колодах
   why: Колоду з грибницею на 12–24 години занурюють у холодну воду. Такий «шок» запускає плодоношення, і
     за 1–2 тижні зʼявляються гриби. Колода дає врожай двічі на рік упродовж 3–4 років.
@@ -36,8 +38,10 @@ thoughts:
   topic: Гриби шиїтаке сушені
   slot: noon
   layout: info
-  subject: a fresh brown shiitake, an arrow-like flow to a dried shrivelled shiitake, and then a bowl of
-    clear golden broth with a rehydrated shiitake in it
+  subject: 'ONLY three objects in a vertical column on the right two thirds of the frame: at the top one
+    fresh plump brown shiitake, in the middle one dried shrivelled shiitake, at the bottom a bowl of
+    clear golden broth with a rehydrated shiitake in it. Draw NO lines, NO arrows, NO markers and NO
+    dots'
   claim: Звідки в сушеного шиїтаке глибокий смак
   why: Велику роль у ньому грає гуанілат — речовина зі смаком умамі, тобто «наваристим». Японець Акіра
     Кунінака виявив її в шиїтаке у 1957 році. Під час сушіння гуанілату в грибі стає більше.
@@ -59,8 +63,9 @@ thoughts:
   topic: Гриби шиїтаке сушені
   slot: sell
   layout: sell
-  subject: the pouch on a wooden board with a few whole dried shiitake caps and a bowl of warm water with
-    shiitake soaking in it
+  subject: 'ONLY this: the pouch standing on a wooden board, fully visible with free space above it, a
+    few whole dried shiitake caps on the board and a bowl of water with shiitake soaking in it; nothing
+    green inside the pouch window, only brown dried mushrooms'
   claim: Цілі шиїтаке, просто висушені
   why: У крафт-пакеті — 50 грамів сушених грибів. Перед готуванням їх замочують у воді, і вони знову
     мʼякнуть.
@@ -70,9 +75,10 @@ thoughts:
 offer:
   topic: Гриби шиїтаке сушені
   layout: offer
-  subject: the pouch at night beside a steaming bowl of ramen with shiitake, a paper lantern glowing and
-    a dark indigo sky with a full moon behind
-  claim: Шиїтаке — від цілого гриба до капсул
+  subject: 'ONLY this: the pouch at night standing on a low wooden table beside a steaming bowl of ramen
+    with shiitake, a paper lantern glowing and a dark indigo sky with a full moon behind; the pouch is
+    fully visible with free space around it'
+  claim: Шиїтаке у чотирьох формах
   extra: Цілі сушені — 50 г|Мелені — 50 г|Капсули — 60 або 120 шт|Екстракт — капсули й порошок
   do: Усі форми — у шапці профілю
   source: 'каталог 09.12.2026: LIS-481453, 481450, 481448/481449, 481454/481455/481456 у наявності'

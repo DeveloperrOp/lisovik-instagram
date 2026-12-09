@@ -156,6 +156,9 @@ p{font-size:35px;line-height:1.36;font-weight:500;color:#26402e}
 .do{margin-top:22px;font-size:31px;font-weight:700;color:#24402e;display:flex;gap:12px}
 .do i{font-style:normal;color:@ACC@}
 .dark .do{color:#f6d9a8}
+/* Ревʼю 10.12: індиго-стрілка й крапка на темній картці не видні. */
+.dark .do i,.dark .dot{color:#f6d9a8;background-color:transparent}
+.dark .dot{background:#f6d9a8}
 ul{list-style:none;margin-top:4px}
 li{font-size:35px;font-weight:500;padding:14px 0;border-top:1px solid rgba(29,51,36,.15);
  display:flex;justify-content:space-between}
@@ -178,7 +181,13 @@ PLACES = {
 def nb(x: str) -> str:
     """Тире не переноситься на початок рядка: «край / — від» читалось погано."""
     # І число не відривається від слова: «у 1753 / році» виглядало зламаним.
-    return re.sub(r"(\d) ", "\\1\u00a0", flat(x).replace(" — ", "\u00a0— "))
+    x = re.sub(r"(\d) ", "\\1\u00a0", flat(x).replace(" — ", "\u00a0— "))
+    # «18– / 21 місяць» — діапазон не рветься на тире (word joiner).
+    x = re.sub(r"(\d)–(\d)", "\\1\u2060–\u2060\\2", x)
+    # «синьо- / зеленою» не рветься на дефісі; однолітерний прийменник
+    # («у», «й», «з») не висить у кінці рядка.
+    x = re.sub(r"(\w)-(\w)", "\\1\u2060-\u2060\\2", x)
+    return re.sub(r"(?<!\S)(\w) ", "\\1\u00a0", x)
 
 
 def card_html(p: dict, t: dict, acc: str) -> str:
@@ -231,6 +240,10 @@ def main() -> int:
     outdir = OUT_DIR / path.stem
     chk = outdir / "_chk"
     chk.mkdir(parents=True, exist_ok=True)
+    # --flash: 3.1-flash у честному 2K. Pro в WDC дає лише 1K і кривить дрібний
+    # текст етикетки («ЛІОВИК» на банці «Для нього», 10.12).
+    if "--flash" in sys.argv:
+        F.IMAGE_MODEL = "gemini-3.1-flash-image"
     tok = None if "--compose" in sys.argv else gen.token()
     for t in items:
         if only and t["slot"] not in only:

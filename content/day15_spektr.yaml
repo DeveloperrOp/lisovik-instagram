@@ -25,11 +25,12 @@ thoughts:
   topic: Набір «Повний спектр»
   slot: morning
   layout: hero
-  subject: the two pouches stand side by side on glass; in front of them a glass petri dish of blue-green
-    spirulina powder and a small heap of bright blue candies
+  subject: the two pouches stand side by side on a matte sage-green surface with no reflections; in
+    front of them a glass petri dish of blue-green spirulina powder and a small glass bowl of glossy
+    bright blue round hard candies (sweets, clearly candies, not tablets or pills)
   claim: Спіруліна, що фарбує цукерки
   why: Її синій пігмент зветься фікоціанін. У 2013 році в США дозволили екстракт спіруліни як барвник
-    для цукерок і жуйки. Синьо-зелений колір спіруліні дають він і хлорофіл разом.
+    для цукерок і жуйки. Синьо-зелений колір спіруліні дають фікоціанін і хлорофіл разом.
   source: govinfo.gov FR-2013-08-13 (2013-19550)
   card: {at: top}
 - key: w15-spektr-noon
@@ -58,17 +59,21 @@ thoughts:
   topic: Набір «Повний спектр»
   slot: sell
   layout: sell
-  subject: the two pouches on a glass shelf; two glass petri dishes in front — one with blue-green
-    spirulina powder, one with deep green chlorella powder
+  subject: 'ONLY this: the two pouches standing side by side on a glass shelf, fully visible with free
+    space around them, and two glass petri dishes in front of them — one with blue-green spirulina
+    powder, one with deep green chlorella powder. Nothing overlaps the pouches: no circles, no magnifier
+    bubbles, no extra objects'
   claim: Набір із двох пакетів
-  why: Обидві без домішок, кожна у своєму пакеті. На пакетах позначки VEGAN і «без ГМО».
+  why: Спіруліна й хлорела без домішок, кожна у своєму пакеті. На пакетах позначки VEGAN і «без ГМО».
   do: Обери порошок або таблетки
   source: склад у каталозі (https://lisovik.com.ua/nabir-spirulina-khlorela-100-h/)
   card: {at: bottom}
 offer:
   topic: Набір «Повний спектр»
   layout: offer
-  subject: the two pouches in a dim lab at night, glass flasks glowing softly blue-green around them
+  subject: 'ONLY this: the two pouches standing side by side on a lab bench in a dim lab at night, fully
+    visible with free space around them, a few glass flasks glowing softly blue-green in the background
+    behind them. Nothing overlaps the pouches: no circles, no magnifier bubbles, no extra objects'
   claim: Повний спектр — порошок або таблетки
   extra: Порошок — 100, 250 або 500 г кожної|Таблетки — 100, 250 або 500 г кожної|Пакетів у наборі — 2
   do: Шукай набір у шапці профілю

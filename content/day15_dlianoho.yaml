@@ -28,8 +28,10 @@ thoughts:
   topic: «Для нього»
   slot: morning
   layout: hero
-  subject: the jar stands in the big central tile on dark slate; other tiles show a cut thick golden-brown
-    rhodiola root next to a pink rose petal, and a gnarled pale ginseng root
+  subject: 'ONLY these tiles: the jar standing on dark slate in the big central tile; one tile with a
+    cut thick golden-brown rhodiola root next to a single pink rose petal; one tile with a pale forked
+    ginseng root WITHOUT any leaves; the remaining tiles are plain sage, forest-green and cream colour
+    tiles. Nothing else: no mushrooms, no bottles or droppers, no leaves anywhere'
   claim: Корінь, що пахне трояндою
   why: Через цей запах рід і назвали від грецького «родон» — троянда. З висушеного кореня колись навіть
     робили замінник трояндової води.
@@ -50,8 +52,9 @@ thoughts:
   topic: «Для нього»
   slot: evening
   layout: macro
-  subject: an open hard-shelled ginseng seed showing a tiny embryo inside, lying on damp sand, next to a
-    few bright red ginseng berries, seen very close; no leaves in the frame at all
+  subject: a small cluster of glossy bright red ginseng berries on damp dark sand, one berry cut open
+    showing two small pale cream round flat seeds inside — the seeds are smaller than the berries; seen
+    very close; no shells, no elongated or larva-like shapes, no leaves in the frame at all
   claim: Насіння, що чекає півтора року
   why: Коли ягоди женьшеню достигають, зародок у насінині ще крихітний — менше півміліметра. Йому треба
     дорости, а насінню — пережити теплу й холодну пору. У природі на все це йде 18–21 місяць.
@@ -72,8 +75,10 @@ thoughts:
 offer:
   topic: «Для нього»
   layout: offer
-  subject: the jar in a dark evening tile lit by a warm desk lamp, with roots on a wooden board in the
-    neighbouring tiles
+  subject: 'ONLY these tiles: the jar in a dark evening tile lit by a warm desk lamp, standing on a
+    wooden board; one tile with pale ginseng roots WITHOUT leaves on a wooden board; the remaining tiles
+    are plain dark-green and cream colour tiles. Nothing else: no mushrooms, no bottles, no leaves, no
+    drawings'
   claim: «Для нього» у трьох формах
   extra: Капсули — 60 шт|Капсули — 120 шт|Мелена суміш — 50 г
   do: Усі форми — у шапці профілю
