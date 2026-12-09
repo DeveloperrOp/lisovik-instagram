@@ -8276,6 +8276,84 @@
    "published_at": null,
    "ig_media_id": null,
    "error": null
+  },
+  {
+   "id": "1213-serenoa-dawn",
+   "kind": "STORIES",
+   "theme": "Пальма сереноа, екстракт",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1213-serenoa-dawn.jpg",
+   "slot_start": "2026-12-13T07:00:00+02:00",
+   "slot_end": "2026-12-13T09:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1213-serenoa-morning",
+   "kind": "STORIES",
+   "theme": "Пальма сереноа, екстракт",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1213-serenoa-morning.jpg",
+   "slot_start": "2026-12-13T10:00:00+02:00",
+   "slot_end": "2026-12-13T11:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1213-serenoa-noon",
+   "kind": "STORIES",
+   "theme": "Пальма сереноа, екстракт",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1213-serenoa-noon.jpg",
+   "slot_start": "2026-12-13T12:00:00+02:00",
+   "slot_end": "2026-12-13T17:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1213-serenoa-evening",
+   "kind": "STORIES",
+   "theme": "Пальма сереноа, екстракт",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1213-serenoa-evening.jpg",
+   "slot_start": "2026-12-13T18:00:00+02:00",
+   "slot_end": "2026-12-13T18:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1213-serenoa-sell",
+   "kind": "STORIES",
+   "theme": "Пальма сереноа, екстракт",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1213-serenoa-sell.jpg",
+   "slot_start": "2026-12-13T19:00:00+02:00",
+   "slot_end": "2026-12-13T19:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1213-serenoa-night",
+   "kind": "STORIES",
+   "theme": "Лісовик",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1213-serenoa-night.jpg",
+   "slot_start": "2026-12-13T20:00:00+02:00",
+   "slot_end": "2026-12-13T23:30:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
   }
  ]
 }
