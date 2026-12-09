@@ -26,22 +26,24 @@ thoughts:
   topic: Гриби шиїтаке сушені
   slot: morning
   layout: hero
-  subject: the pouch stands on a dark wooden board beside an oak log with drilled holes, brown shiitake
-    growing out of the holes and water dripping from the log; every mushroom cap is smooth plain brown
-    with NO dots, NO speckles, NO spots and NO ring on the stem
+  subject: the pouch stands on a dark wooden board in the LOWER HALF of the frame — its top edge no
+    higher than the middle of the frame — beside an oak log with drilled holes, brown shiitake growing
+    out of the holes and water dripping from the log; every mushroom cap is smooth plain brown with NO
+    dots, NO speckles, NO spots and NO ring on the stem; the upper half of the frame is calm sky
   claim: Як «будять» шиїтаке на колодах
-  why: Колоду з грибницею на 12–24 години занурюють у холодну воду. Такий «шок» запускає плодоношення, і
-    за 1–2 тижні зʼявляються гриби. Колода дає врожай двічі на рік упродовж 3–4 років.
+  why: 'Колоду з грибницею на 12–24 години занурюють у холодну воду. Такий «шок» запускає плодоношення:
+    за 1–2 тижні на колоді зʼявляються гриби.'
   source: smallfarms.cornell.edu shiitake basics («soaking logs in cold water… 12 to 24 hours», «within a 7- to 14-day period», «fruit biannually for three to four years»)
-  card: {at: top}
+  card: {at: top, y: 200}
+  shift: 140
 - key: w15-shiitake-noon
   topic: Гриби шиїтаке сушені
   slot: noon
   layout: info
   subject: 'ONLY three objects in a vertical column on the right two thirds of the frame: at the top one
-    fresh plump brown shiitake, in the middle one dried shrivelled shiitake, at the bottom a bowl of
-    clear golden broth with a rehydrated shiitake in it. Draw NO lines, NO arrows, NO markers and NO
-    dots'
+    fresh plump shiitake with a smooth plain uniformly brown cap (no pattern, no patches, no cracks, no
+    dots), in the middle one dried shrivelled shiitake, at the bottom a bowl of clear golden broth with
+    a rehydrated shiitake in it. Draw NO lines, NO arrows, NO markers'
   claim: Звідки в сушеного шиїтаке глибокий смак
   why: Велику роль у ньому грає гуанілат — речовина зі смаком умамі, тобто «наваристим». Японець Акіра
     Кунінака виявив її в шиїтаке у 1957 році. Під час сушіння гуанілату в грибі стає більше.
@@ -63,9 +65,10 @@ thoughts:
   topic: Гриби шиїтаке сушені
   slot: sell
   layout: sell
-  subject: 'ONLY this: the pouch standing on a wooden board, fully visible with free space above it, a
-    few whole dried shiitake caps on the board and a bowl of water with shiitake soaking in it; nothing
-    green inside the pouch window, only brown dried mushrooms'
+  subject: 'ONLY this: a SMALL pouch standing on a wooden board, the whole pouch between 12% and 50% of
+    the frame height (its bottom edge above the middle of the frame), free space above it; a few whole
+    dried shiitake caps and a bowl of water with shiitake soaking in it on the board next to it; the
+    lower half of the frame is an empty plain wooden table; nothing green inside the pouch window'
   claim: Цілі шиїтаке, просто висушені
   why: У крафт-пакеті — 50 грамів сушених грибів. Перед готуванням їх замочують у воді, і вони знову
     мʼякнуть.

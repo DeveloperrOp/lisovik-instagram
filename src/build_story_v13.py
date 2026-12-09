@@ -222,10 +222,19 @@ def render(stem: str, p: dict, t: dict, bg: Path) -> str:
     Image.open(bg).convert("RGB").resize((W, int(W * Image.open(bg).height
                                                   / Image.open(bg).width)),
                                          Image.LANCZOS).save(big)
+    # shift: модель уперто ставить пакет вище, ніж просиш, і верх лягає під
+    # картку. Тоді фон опускаємо на shift px, а згори тягнемо колір неба.
+    shift = int(t.get("shift", 0))
+    extra = ""
+    if shift:
+        r, g, b = Image.open(big).convert("RGB").resize((1, 1), Image.BOX,
+                                                         (0, 0, W, 40)).getpixel((0, 0))
+        extra = (f".bg{{background:rgb({r},{g},{b}) url('{data_uri(big)}') no-repeat "
+                 f"center {shift}px/{W}px auto}}")
     return ("<!doctype html><html><head><meta charset='utf-8'>"
             "<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;"
             "600;700;800&display=swap' rel='stylesheet'><style>"
-            + CSS.replace("@BG@", data_uri(big)).replace("@ACC@", acc)
+            + CSS.replace("@BG@", data_uri(big)).replace("@ACC@", acc) + extra
             + "</style></head><body><div class=bg></div>"
             + card_html(p, t, acc) + "</body></html>")
 
