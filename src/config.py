@@ -47,9 +47,12 @@ GRAPH_VERSION = "v26.0"
 # токен береться саме в нього, а не в активного логіна gcloud. Міняти
 # активний акаунт глобально не варто — від нього залежить решта роботи
 # на цій машині.
+# 09.12.2026: project-920bdc6d на logicoresofte відповідає 403
+# CONSUMER_INVALID (проєкт вимкнено). Ярик: «в проекте WDC есть доступ к
+# вертексу» — беремо проєкт WDC (viknadverikomfort), там Vertex і біллінг живі.
 GCP_PROJECT = os.environ.get("LISOVIK_GCP_PROJECT",
-                             "project-920bdc6d-4e87-45a8-b83")
-GCP_ACCOUNT = os.environ.get("LISOVIK_GCP_ACCOUNT", "logicoresofte@gmail.com")
+                             "project-bee58fb1-879d-4b26-bbc")
+GCP_ACCOUNT = os.environ.get("LISOVIK_GCP_ACCOUNT", "viknadverikomfort@gmail.com")
 GCP_LOCATION = "global"
 IMAGE_MODEL = "gemini-3.1-flash-image"   # 2K держит украинский текст без ошибок
 IMAGE_MODEL_FALLBACK = "gemini-3-pro-image"
