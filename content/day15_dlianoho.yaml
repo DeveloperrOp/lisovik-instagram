@@ -7,7 +7,8 @@ product:
   price: 487
   ref: w15_jar_dlianoho_LIS-481896.jpg
   pack: a clear transparent plastic jar with a wide white screw lid, filled with white capsules that are
-    visible through the plastic, and a grey-blue label with a fine line pattern of mushrooms, the white
+    visible through the plastic, and a grey-blue label with a fine line pattern of plain outline mushrooms
+    (no spots, no rings), the white
     ЛІСОВИК emblem (a tree whose trunk is a bearded old man's face) in the centre, photo strips of roots
     at the sides, the words ДЛЯ НЬОГО and a small line КАПСУЛИ 60 ШТ - 30 Г at the bottom
 thoughts:
@@ -29,10 +30,10 @@ thoughts:
   layout: hero
   subject: the jar stands in the big central tile on dark slate; other tiles show a cut thick golden-brown
     rhodiola root next to a pink rose petal, and a gnarled pale ginseng root
-  claim: Чому родіолу назвали рожевою
-  why: Назва роду походить від грецького «родон» — троянда. Кореневище родіоли пахне трояндою. Звідси й
-    назва виду — rosea, «рожева».
-  source: en.wikipedia.org Rhodiola; pfaf.org Rhodiola rosea
+  claim: Корінь, що пахне трояндою
+  why: Через цей запах рід і назвали від грецького «родон» — троянда. З висушеного кореня колись навіть
+    робили замінник трояндової води.
+  source: en.wikipedia.org Rhodiola («referring to the rose-like smell of the roots», Eggli & Newton 2004); pfaf.org Rhodiola rosea («dried root smells strongly of roses»); PMC2992135
   card: {at: top}
 - key: w15-dlianoho-noon
   topic: «Для нього»
@@ -41,8 +42,8 @@ thoughts:
   subject: three stacked tiles on the right — a rhodiola clump on a cold arctic tundra rock, a rhodiola
     clump on a high mountain scree, a rhodiola clump in a crevice of a wet sea cliff above waves
   claim: Від Арктики до гірських скель
-  why: Родіола росте в арктичних краях Європи, Азії та Америки. Південніше вона тримається лише гір. Її
-    знаходили навіть на прибережних скелях над морем.
+  why: Родіола, вона ж золотий корінь, росте в арктичних краях Європи, Азії та Америки. Південніше її
+    частіше знаходять у горах. Траплялась вона навіть на прибережних скелях над морем.
   source: pfaf.org Rhodiola rosea; redbook-ua.org rhodiola-rosea-l
   card: {at: left}
 - key: w15-dlianoho-evening
@@ -50,10 +51,10 @@ thoughts:
   slot: evening
   layout: macro
   subject: an open hard-shelled ginseng seed showing a tiny embryo inside, lying on damp sand, next to a
-    few bright red ginseng berries, seen very close
-  claim: Насіння женьшеню сходить за півтора року
-  why: Коли насіння збирають, зародок у ньому ще крихітний — менше півміліметра. Йому треба пережити
-    теплу й холодну пору, по сто днів кожна. Тож сходи зʼявляються лише через 18–21 місяць.
+    few bright red ginseng berries, seen very close; no leaves in the frame at all
+  claim: Насіння, що чекає півтора року
+  why: Коли ягоди женьшеню достигають, зародок у насінині ще крихітний — менше півміліметра. Йому треба
+    дорости, а насінню — пережити теплу й холодну пору. У природі на все це йде 18–21 місяць.
   source: mdpi.com/2077-0472/15/4/426 (Kim, Agriculture 2025)
   card: {at: top}
 - key: w15-dlianoho-sell
@@ -63,7 +64,8 @@ thoughts:
   subject: the jar stands in the central tile; small tiles around show a golden rhodiola root, a pale
     ginseng root and a few white capsules in a stone dish
   claim: Що в капсулі «Для нього»
-  why: Золотий корінь, тобто родіола рожева, — 70%. Ще 30% — женьшень. Оболонка капсули вегетаріанська.
+  why: 'Склад суміші: 70% — золотий корінь, тобто родіола рожева, і 30% — женьшень. Оболонка капсули
+    вегетаріанська.'
   do: Обери капсули або мелену суміш
   source: склад у характеристиках каталогу (https://lisovik.com.ua/dlia-noho-zolotyi-korin-ta-zhenshen-kapsuly-60-sht-po-0.5-h/)
   card: {at: bottom}

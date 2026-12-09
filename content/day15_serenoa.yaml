@@ -16,10 +16,11 @@ thoughts:
   slot: dawn
   layout: scene
   subject: a sunny sandy pine scrub at sunrise where low fan palms grow from thick horizontal trunks
-    that crawl along the sandy ground and branch, with tall pines far behind
+    that crawl along the sandy ground and branch, tall pines far behind; the palm fans are clearly palms
+    — many stiff, smooth-edged, sword-like segments joined at a round base, never serrated leaflets
   claim: Пальма, що повзе по землі
-  why: Латинське repens означає «повзучий». Стовбур цієї пальми лежить на землі й галузиться. Тож вона
-    росте низькими заростями, а не деревом.
+  why: Латинське repens означає «повзучий». Стовбур цієї пальми лежить на землі або ховається в ній і
+    галузиться. Тож вона росте здебільшого низькими заростями, а не деревом.
   source: fairchildgarden.org Serenoa; research.fs.usda.gov/feis serrep
   card: {at: bottom}
 - key: w15-serenoa-morning
@@ -29,8 +30,8 @@ thoughts:
   subject: the jar stands in front of an old herbarium sheet with a pressed fan-shaped palm leaf on it,
     paper layers of fan leaves around
   claim: Чиє імʼя сховане в слові «сереноа»
-  why: Рід назвали на честь Серено Вотсона, ботаніка з Гарварду. Він описав чимало нових рослин Північної
-    Америки. Тепер його імʼя носить пальма з півдня США.
+  why: Рід назвали на честь Серено Вотсона, ботаніка з Гарварду. Він описав чимало нових рослин
+    Північної Америки. Тепер його імʼя носить пальма з південного сходу США.
   source: fairchildgarden.org Serenoa; en.wikipedia.org Serenoa
   card: {at: top}
 - key: w15-serenoa-noon
@@ -40,19 +41,20 @@ thoughts:
   subject: a wide patch of low fan palms shown as a cut-away — above ground many fans, below ground one
     long branching trunk connecting them all
   claim: Скільки років живе сереноа
-  why: Пальма розростається пагонами — це її генетичні копії, клони. Окремі рослини у Флориді мають
-    близько 500 років. Вік цілих заростей оцінюють у тисячі років.
-  source: en.wikipedia.org Serenoa (Tanner 1996); indefenseofplants.com old trees
+  why: Пальма розростається пагонами, які є її генетичними копіями, тобто клонами. Окремі стовбури у
+    Флориді живуть понад 500 років. А деяким клонам, за оцінкою вчених, понад 5000.
+  source: florida.plantatlas.usf.edu Plant.aspx?id=2664 («some genets over 5,000 years» — Takahashi et al. 2011, Mol Ecol, doi 10.1111/j.1365-294X.2011.05212.x; «some ramets over 500 years» — Abrahamson 1995)
   card: {at: left}
 - key: w15-serenoa-evening
   topic: Пальма сереноа, екстракт
   slot: evening
   layout: macro
-  subject: fresh bright green palm fans sprouting from charred blackened sandy ground after a fire, seen
-    very close
+  subject: tightly folded bright green palm spears and young stiff pleated palm fans sprouting from
+    charred blackened sandy ground after a fire, seen very close; smooth-edged sword-like segments,
+    never serrated leaflets
   claim: Що робить пальма після пожежі
-  why: Вогонь нищить лише листя, кореневища під землею вціліють. Кореневище — це підземне стебло рослини.
-    Невдовзі з нього пробивається нове зелене віяло.
+  why: Вогонь знищує листя, а стовбур, що ховається під землею, лишається цілим. Невдовзі з нього
+    пробивається нове зелене віяло.
   source: research.fs.usda.gov/feis serrep
   card: {at: top}
 - key: w15-serenoa-sell
@@ -61,15 +63,15 @@ thoughts:
   layout: sell
   subject: around the jar lie paper fan leaves and a small cluster of dark ripe palm fruits
   claim: 'Капсула сереноа: два інгредієнти'
-  why: Екстракт плодів пальми й рослинна оболонка, що зветься HPMC. Майже половину екстракту, до 45%,
-    становлять жирні кислоти.
+  why: Екстракт плодів пальми й рослинна оболонка з целюлози — HPMC. Жирних кислот в екстракті — до 45%.
   do: Обери банку на місяць або на два
   source: склад і порція в каталозі (https://lisovik.com.ua/palma-serenoa-ekstrakt-kapsuly-60-sht-po-06-h/)
   card: {at: bottom}
 offer:
   topic: Пальма сереноа, екстракт
   layout: offer
-  subject: the jar under a dark paper night sky with a paper moon, silhouettes of paper fan palms around
+  subject: the jar under a dark paper night sky with small paper stars, silhouettes of paper fan palms
+    around
   claim: Пальма сереноа — дві банки на вибір
   extra: Капсул у банці — 60 або 120|Одна капсула — 0,6 г|Жирних кислот — до 45%
   do: Обидві банки — у шапці профілю

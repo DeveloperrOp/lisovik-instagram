@@ -16,9 +16,9 @@ thoughts:
   layout: scene
   subject: inside a space station module, a glass photobioreactor tube glowing blue-green with rising
     bubbles, the Earth seen through a round window behind
-  claim: Що спіруліна робила на МКС
-  why: У грудні 2017 року її відправили на космічну станцію. Там вона росла в скляному реакторі на світлі
-    й перетворювала вуглекислий газ на кисень. Працювала так само швидко, як на Землі.
+  claim: Що спіруліна робила в космосі
+  why: У грудні 2017 року її відправили на Міжнародну космічну станцію. Там у скляному реакторі на
+    світлі вона перетворювала вуглекислий газ на кисень. І робила це так само швидко, як на Землі.
   source: esa.int Green smoothies in space
   card: {at: bottom}
 - key: w15-spektr-morning
@@ -28,8 +28,8 @@ thoughts:
   subject: the two pouches stand side by side on glass; in front of them a glass petri dish of blue-green
     spirulina powder and a small heap of bright blue candies
   claim: Спіруліна, що фарбує цукерки
-  why: Її синій пігмент зветься фікоціанін. У 2013 році США дозволили екстракт спіруліни як барвник для
-    цукерок і жуйки. Синьо-зеленою спіруліну роблять разом він і хлорофіл.
+  why: Її синій пігмент зветься фікоціанін. У 2013 році в США дозволили екстракт спіруліни як барвник
+    для цукерок і жуйки. Синьо-зелений колір спіруліні дають він і хлорофіл разом.
   source: govinfo.gov FR-2013-08-13 (2013-19550)
   card: {at: top}
 - key: w15-spektr-noon
@@ -39,8 +39,8 @@ thoughts:
   subject: a large round green chlorella cell with a bright chloroplast inside, and beside it a coiled
     blue-green spirulina filament, both under a glass microscope lens
   claim: Що спільного в хлорели й спіруліни
-  why: У клітині хлорели є хлоропласт — її «зелена фабрика». Він походить від ціанобактерій, до яких
-    належить і спіруліна. Тож у хлорелі живе далекий нащадок родичів спіруліни.
+  why: У клітині хлорели є хлоропласт — її «зелена фабрика». Колись він був самостійною синьо-зеленою
+    бактерією, родичкою спіруліни. Давня клітина її поглинула, і так бактерія стала частиною клітини.
   source: en.wikipedia.org Cyanobacteria; en.wikipedia.org Chlorella vulgaris
   card: {at: left}
 - key: w15-spektr-evening
@@ -50,8 +50,8 @@ thoughts:
   subject: a vintage glass flask of vivid green water on a lab bench and one green drop on a glass slide,
     seen very close
   claim: Що означає слово «хлорела»
-  why: Грецьке «хлорос» означає «зелений», а латинське -ella робить слово зменшеним. Виходить
-    «маленька зелена». Таку назву роду дав голландець Мартінус Бейєрінк у 1890 році.
+  why: Грецьке «хлорос» означає «зелений», а латинський суфікс -ella — зменшувальний. Виходить «маленька
+    зелена». Назву роду дав нідерландський мікробіолог Мартінус Бейєрінк у 1890 році.
   source: en.wikipedia.org Chlorella; en.wikipedia.org Chlorella vulgaris
   card: {at: top}
 - key: w15-spektr-sell
@@ -60,9 +60,8 @@ thoughts:
   layout: sell
   subject: the two pouches on a glass shelf; two glass petri dishes in front — one with blue-green
     spirulina powder, one with deep green chlorella powder
-  claim: Дві водорості — два пакети
-  why: Спіруліна й хлорела без домішок, кожна у своєму пакеті по 100 грамів. На пакетах позначки VEGAN і
-    без ГМО.
+  claim: Набір із двох пакетів
+  why: Обидві без домішок, кожна у своєму пакеті. На пакетах позначки VEGAN і «без ГМО».
   do: Обери порошок або таблетки
   source: склад у каталозі (https://lisovik.com.ua/nabir-spirulina-khlorela-100-h/)
   card: {at: bottom}

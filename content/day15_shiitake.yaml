@@ -16,21 +16,21 @@ thoughts:
   layout: scene
   subject: an evergreen forest of tall shii trees at dawn on a misty Japanese hillside, with chestnut-like
     nuts in spiky cups on a branch in the foreground and a few brown shiitake growing on a fallen log
-  claim: Шиїтаке названо на честь дерева
-  why: Японське «сії» — це вічнозелене дерево заввишки до 30 метрів, а «таке» означає «гриб». Виходить
-    «гриб із дерева сії». Горішки самого сії теж їстівні — їх варять або смажать.
+  claim: Що ховається в імені шиїтаке
+  why: Японське «сії» — це вічнозелене дерево, а «таке» означає «гриб». На його стовбурах цей гриб і
+    росте в природі. Горішки сії теж їстівні — їх варять або смажать.
   source: en.wikipedia.org Castanopsis cuspidata; smallfarms.cornell.edu shiitake basics
   card: {at: bottom}
 - key: w15-shiitake-morning
   topic: Гриби шиїтаке сушені
   slot: morning
   layout: hero
-  subject: the pouch stands on a dark wooden board; in front of it several dried brown shiitake caps with
-    a white flower-like pattern of cracks on top
-  claim: Чому тріщини на шапці — це добре
-  why: Сушений шиїтаке з візерунком тріщин зветься хуа-гу — «квітковий гриб». У рейтингу гонконзького
-    гіда Michelin він стоїть вище за інші сорти. Що більше тріщин, то вища ціна.
-  source: guide.michelin.com how-to-choose-the-best-mushroom; en.wikipedia.org Pyogo
+  subject: the pouch stands on a dark wooden board beside an oak log with drilled holes, brown shiitake
+    growing out of the holes and water dripping from the log
+  claim: Як «будять» шиїтаке на колодах
+  why: Колоду з грибницею на 12–24 години занурюють у холодну воду. Такий «шок» запускає плодоношення, і
+    за 1–2 тижні зʼявляються гриби. Колода дає врожай двічі на рік упродовж 3–4 років.
+  source: smallfarms.cornell.edu shiitake basics («soaking logs in cold water… 12 to 24 hours», «within a 7- to 14-day period», «fruit biannually for three to four years»)
   card: {at: top}
 - key: w15-shiitake-noon
   topic: Гриби шиїтаке сушені
@@ -38,20 +38,21 @@ thoughts:
   layout: info
   subject: a fresh brown shiitake, an arrow-like flow to a dried shrivelled shiitake, and then a bowl of
     clear golden broth with a rehydrated shiitake in it
-  claim: Сушіння додає шиїтаке смаку
-  why: Коли гриб сушать, у клітинах розпадаються нуклеїнові кислоти. З них утворюється гуанілат — речовина
-    зі смаком умамі. Її в шиїтаке знайшов японець Акіра Кунінака в 1957 році.
-  source: en.wikipedia.org Guanosine monophosphate; en.wikipedia.org Umami
+  claim: Звідки в сушеного шиїтаке глибокий смак
+  why: Велику роль у ньому грає гуанілат — речовина зі смаком умамі, тобто «наваристим». Японець Акіра
+    Кунінака виявив її в шиїтаке у 1957 році. Під час сушіння гуанілату в грибі стає більше.
+  source: en.wikipedia.org Umami («In 1957, Akira Kuninaka realized that the ribonucleotide GMP present in shiitake…»); en.wikipedia.org Guanosine monophosphate («drying process significantly increases GMP content»)
   card: {at: left}
 - key: w15-shiitake-evening
   topic: Гриби шиїтаке сушені
   slot: evening
   layout: macro
-  subject: a row of plump round-capped dried shiitake with caps still curled under, next to one flat
-    fully opened cap, on a wooden board, seen very close
+  subject: a row of plump round-capped dried shiitake with smooth brown caps still curled under, next to
+    one flat fully opened cap, on a wooden board, seen very close; no white spots on the caps, no ring
+    on the stems
   claim: Донко — гриб, що не встиг розкритися
-  why: Так японці звуть шиїтаке, зібраний узимку, поки шапка ще не розкрилася. Серед сушених грибів його
-    цінують як делікатес.
+  why: Так японці звуть шиїтаке, зібраний узимку, поки шапка ще не розкрилася. Серед сушених грибів
+    донко цінують як делікатес.
   source: nippon.com/en/articles/-/13919; en.wikipedia.org Pyogo
   card: {at: top}
 - key: w15-shiitake-sell
@@ -61,8 +62,8 @@ thoughts:
   subject: the pouch on a wooden board with a few whole dried shiitake caps and a bowl of warm water with
     shiitake soaking in it
   claim: Цілі шиїтаке, просто висушені
-  why: У крафт-пакеті 50 грамів цілих сушених грибів. Перед готуванням їх замочують у теплій воді, і вони
-    знову мʼякнуть.
+  why: У крафт-пакеті — 50 грамів сушених грибів. Перед готуванням їх замочують у воді, і вони знову
+    мʼякнуть.
   do: Замочи й додай до супу чи рамену
   source: каталог (https://lisovik.com.ua/hryby-shyitake-susheni-50h/)
   card: {at: bottom}
@@ -72,7 +73,7 @@ offer:
   subject: the pouch at night beside a steaming bowl of ramen with shiitake, a paper lantern glowing and
     a dark indigo sky with a full moon behind
   claim: Шиїтаке — від цілого гриба до капсул
-  extra: Цілі сушені — 50 г|Мелені — 50 г|Капсули — 60 або 120 шт|Екстракт 10:1 — капсули й порошок
+  extra: Цілі сушені — 50 г|Мелені — 50 г|Капсули — 60 або 120 шт|Екстракт — капсули й порошок
   do: Усі форми — у шапці профілю
   source: 'каталог 09.12.2026: LIS-481453, 481450, 481448/481449, 481454/481455/481456 у наявності'
   card: {at: bottom, dark: true}
