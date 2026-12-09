@@ -8432,6 +8432,84 @@
    "published_at": null,
    "ig_media_id": null,
    "error": null
+  },
+  {
+   "id": "1215-spektr-dawn",
+   "kind": "STORIES",
+   "theme": "Набір «Повний спектр»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1215-spektr-dawn.jpg",
+   "slot_start": "2026-12-15T07:00:00+02:00",
+   "slot_end": "2026-12-15T09:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1215-spektr-morning",
+   "kind": "STORIES",
+   "theme": "Набір «Повний спектр»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1215-spektr-morning.jpg",
+   "slot_start": "2026-12-15T10:00:00+02:00",
+   "slot_end": "2026-12-15T11:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1215-spektr-noon",
+   "kind": "STORIES",
+   "theme": "Набір «Повний спектр»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1215-spektr-noon.jpg",
+   "slot_start": "2026-12-15T12:00:00+02:00",
+   "slot_end": "2026-12-15T17:45:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1215-spektr-evening",
+   "kind": "STORIES",
+   "theme": "Набір «Повний спектр»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1215-spektr-evening.jpg",
+   "slot_start": "2026-12-15T18:00:00+02:00",
+   "slot_end": "2026-12-15T18:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1215-spektr-sell",
+   "kind": "STORIES",
+   "theme": "Набір «Повний спектр»",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1215-spektr-sell.jpg",
+   "slot_start": "2026-12-15T19:00:00+02:00",
+   "slot_end": "2026-12-15T19:55:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
+  },
+  {
+   "id": "1215-spektr-night",
+   "kind": "STORIES",
+   "theme": "Лісовик",
+   "headline": "",
+   "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1215-spektr-night.jpg",
+   "slot_start": "2026-12-15T20:00:00+02:00",
+   "slot_end": "2026-12-15T23:30:00+02:00",
+   "status": "approved",
+   "published_at": null,
+   "ig_media_id": null,
+   "error": null
   }
  ]
 }
