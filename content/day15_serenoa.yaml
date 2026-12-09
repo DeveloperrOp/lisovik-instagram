@@ -1,0 +1,77 @@
+# Тиждень 15: Пальма сереноа, екстракт. Подача «сім стилів однією родиною» (build_story_v13), день 4 — паперова діорама.
+# product: https://lisovik.com.ua/palma-serenoa-ekstrakt-kapsuly-60-sht-po-06-h/
+# Каталог 09.12: екстракт плодів + оболонка HPMC, жирних кислот до 45%, капсула 0,6 г, дві на день; 60 і 120 шт. Лише ботаніка: ні слова про простату й чоловіче здоровʼя.
+product:
+  name: Пальма сереноа, екстракт
+  plaque: Пальма сереноа
+  price: 445
+  ref: w15_jar_serenoa_LIS-N452046.jpg
+  pack: a white plastic jar with a white screw cap and a deep green label with a darker palm-leaf
+    pattern, the white ЛІСОВИК emblem (a tree whose trunk is a bearded old man's face) in the centre,
+    small round ISO and HACCP badges at the top, a small round red badge, the words ДІЄТИЧНА ДОБАВКА
+    ПАЛЬМА СЕРЕНОА in white and a small line КАПСУЛИ 60 ШТ - 36 Г at the bottom
+thoughts:
+- key: w15-serenoa-dawn
+  topic: Пальма сереноа, екстракт
+  slot: dawn
+  layout: scene
+  subject: a sunny sandy pine scrub at sunrise where low fan palms grow from thick horizontal trunks
+    that crawl along the sandy ground and branch, with tall pines far behind
+  claim: Пальма, що повзе по землі
+  why: Латинське repens означає «повзучий». Стовбур цієї пальми лежить на землі й галузиться. Тож вона
+    росте низькими заростями, а не деревом.
+  source: fairchildgarden.org Serenoa; research.fs.usda.gov/feis serrep
+  card: {at: bottom}
+- key: w15-serenoa-morning
+  topic: Пальма сереноа, екстракт
+  slot: morning
+  layout: hero
+  subject: the jar stands in front of an old herbarium sheet with a pressed fan-shaped palm leaf on it,
+    paper layers of fan leaves around
+  claim: Чиє імʼя сховане в слові «сереноа»
+  why: Рід назвали на честь Серено Вотсона, ботаніка з Гарварду. Він описав чимало нових рослин Північної
+    Америки. Тепер його імʼя носить пальма з півдня США.
+  source: fairchildgarden.org Serenoa; en.wikipedia.org Serenoa
+  card: {at: top}
+- key: w15-serenoa-noon
+  topic: Пальма сереноа, екстракт
+  slot: noon
+  layout: info
+  subject: a wide patch of low fan palms shown as a cut-away — above ground many fans, below ground one
+    long branching trunk connecting them all
+  claim: Скільки років живе сереноа
+  why: Пальма розростається пагонами — це її генетичні копії, клони. Окремі рослини у Флориді мають
+    близько 500 років. Вік цілих заростей оцінюють у тисячі років.
+  source: en.wikipedia.org Serenoa (Tanner 1996); indefenseofplants.com old trees
+  card: {at: left}
+- key: w15-serenoa-evening
+  topic: Пальма сереноа, екстракт
+  slot: evening
+  layout: macro
+  subject: fresh bright green palm fans sprouting from charred blackened sandy ground after a fire, seen
+    very close
+  claim: Що робить пальма після пожежі
+  why: Вогонь нищить лише листя, кореневища під землею вціліють. Кореневище — це підземне стебло рослини.
+    Невдовзі з нього пробивається нове зелене віяло.
+  source: research.fs.usda.gov/feis serrep
+  card: {at: top}
+- key: w15-serenoa-sell
+  topic: Пальма сереноа, екстракт
+  slot: sell
+  layout: sell
+  subject: around the jar lie paper fan leaves and a small cluster of dark ripe palm fruits
+  claim: 'Капсула сереноа: два інгредієнти'
+  why: Екстракт плодів пальми й рослинна оболонка, що зветься HPMC. Майже половину екстракту, до 45%,
+    становлять жирні кислоти.
+  do: Обери банку на місяць або на два
+  source: склад і порція в каталозі (https://lisovik.com.ua/palma-serenoa-ekstrakt-kapsuly-60-sht-po-06-h/)
+  card: {at: bottom}
+offer:
+  topic: Пальма сереноа, екстракт
+  layout: offer
+  subject: the jar under a dark paper night sky with a paper moon, silhouettes of paper fan palms around
+  claim: Пальма сереноа — дві банки на вибір
+  extra: Капсул у банці — 60 або 120|Одна капсула — 0,6 г|Жирних кислот — до 45%
+  do: Обидві банки — у шапці профілю
+  source: 'каталог 09.12.2026: LIS-N452046/N452059 у наявності'
+  card: {at: bottom, dark: true}

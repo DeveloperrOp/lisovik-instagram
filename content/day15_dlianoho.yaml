@@ -1,0 +1,79 @@
+# Тиждень 15: «Для нього» — золотий корінь і женьшень. Подача «сім стилів однією родиною» (build_story_v13), день 5 — бенто-сітка.
+# product: https://lisovik.com.ua/dlia-noho-zolotyi-korin-ta-zhenshen-kapsuly-60-sht-po-0.5-h/
+# Каталог 09.12 (характеристики): золотий корінь (Rhodiola rosea) 70%, женьшень (Panax ginseng) 30%, вегетаріанські капсули; 60 шт = 30 г; є 120 шт і мелена суміш 50 г. Лише ботаніка: опис на сайті обіцяє «силу» — цього не брати.
+product:
+  name: «Для нього» — золотий корінь і женьшень
+  plaque: «Для нього»
+  price: 487
+  ref: w15_jar_dlianoho_LIS-481896.jpg
+  pack: a clear transparent plastic jar with a wide white screw lid, filled with white capsules that are
+    visible through the plastic, and a grey-blue label with a fine line pattern of mushrooms, the white
+    ЛІСОВИК emblem (a tree whose trunk is a bearded old man's face) in the centre, photo strips of roots
+    at the sides, the words ДЛЯ НЬОГО and a small line КАПСУЛИ 60 ШТ - 30 Г at the bottom
+thoughts:
+- key: w15-dlianoho-dawn
+  topic: «Для нього»
+  slot: dawn
+  layout: scene
+  subject: a big tile with a rocky high-mountain scree slope at sunrise where low succulent rhodiola
+    cushions with flat yellow flower heads grow between grey stones, a smaller tile with a misty mountain
+    ridge, a smaller tile with yellow flower heads up close
+  claim: Де в Україні росте золотий корінь
+  why: Лише високо в горах — на скелях і камʼянистих схилах Чорногори, Свидовця й Мармаросів. Це висота
+    1550–2030 метрів. У Червоній книзі України вид має статус «вразливий».
+  source: redbook-ua.org rhodiola-rosea-l
+  card: {at: bottom}
+- key: w15-dlianoho-morning
+  topic: «Для нього»
+  slot: morning
+  layout: hero
+  subject: the jar stands in the big central tile on dark slate; other tiles show a cut thick golden-brown
+    rhodiola root next to a pink rose petal, and a gnarled pale ginseng root
+  claim: Чому родіолу назвали рожевою
+  why: Назва роду походить від грецького «родон» — троянда. Кореневище родіоли пахне трояндою. Звідси й
+    назва виду — rosea, «рожева».
+  source: en.wikipedia.org Rhodiola; pfaf.org Rhodiola rosea
+  card: {at: top}
+- key: w15-dlianoho-noon
+  topic: «Для нього»
+  slot: noon
+  layout: info
+  subject: three stacked tiles on the right — a rhodiola clump on a cold arctic tundra rock, a rhodiola
+    clump on a high mountain scree, a rhodiola clump in a crevice of a wet sea cliff above waves
+  claim: Від Арктики до гірських скель
+  why: Родіола росте в арктичних краях Європи, Азії та Америки. Південніше вона тримається лише гір. Її
+    знаходили навіть на прибережних скелях над морем.
+  source: pfaf.org Rhodiola rosea; redbook-ua.org rhodiola-rosea-l
+  card: {at: left}
+- key: w15-dlianoho-evening
+  topic: «Для нього»
+  slot: evening
+  layout: macro
+  subject: an open hard-shelled ginseng seed showing a tiny embryo inside, lying on damp sand, next to a
+    few bright red ginseng berries, seen very close
+  claim: Насіння женьшеню сходить за півтора року
+  why: Коли насіння збирають, зародок у ньому ще крихітний — менше півміліметра. Йому треба пережити
+    теплу й холодну пору, по сто днів кожна. Тож сходи зʼявляються лише через 18–21 місяць.
+  source: mdpi.com/2077-0472/15/4/426 (Kim, Agriculture 2025)
+  card: {at: top}
+- key: w15-dlianoho-sell
+  topic: «Для нього»
+  slot: sell
+  layout: sell
+  subject: the jar stands in the central tile; small tiles around show a golden rhodiola root, a pale
+    ginseng root and a few white capsules in a stone dish
+  claim: Що в капсулі «Для нього»
+  why: Золотий корінь, тобто родіола рожева, — 70%. Ще 30% — женьшень. Оболонка капсули вегетаріанська.
+  do: Обери капсули або мелену суміш
+  source: склад у характеристиках каталогу (https://lisovik.com.ua/dlia-noho-zolotyi-korin-ta-zhenshen-kapsuly-60-sht-po-0.5-h/)
+  card: {at: bottom}
+offer:
+  topic: «Для нього»
+  layout: offer
+  subject: the jar in a dark evening tile lit by a warm desk lamp, with roots on a wooden board in the
+    neighbouring tiles
+  claim: «Для нього» у трьох формах
+  extra: Капсули — 60 шт|Капсули — 120 шт|Мелена суміш — 50 г
+  do: Усі форми — у шапці профілю
+  source: 'каталог 09.12.2026: LIS-481896/481897/481898 у наявності'
+  card: {at: bottom, dark: true}

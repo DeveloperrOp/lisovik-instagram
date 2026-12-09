@@ -1,0 +1,82 @@
+# Тиждень 15: Чай «Карпатський бальзам». Подача «сім стилів однією родиною» (build_story_v13), день 1 — мʼяке 3D.
+# product: https://lisovik.com.ua/chai-karpatskyi-balzam-40-h/
+# Склад з каталогу 09.12: мʼята, меліса, звіробій, липа, червона горобина, материнка. 40 г, розсипний, без кофеїну.
+product:
+  name: Чай «Карпатський бальзам»
+  plaque: Карпатський бальзам
+  price: 180
+  ref: w15_box_balzam_LIS-CHAI-001.jpg
+  pack: a tall cream-white cardboard tea box with a fine brown hand-drawn line pattern of mushrooms and
+    leaves, the big brown ЛІСОВИК emblem (a tree whose trunk is a bearded old man's face) in the centre,
+    the words ЧАЙ КАРПАТСЬКИЙ БАЛЬЗАМ in brown, a photo band of green herbs, yellow flowers and red
+    rowan berries near the bottom, and a small green band with a QR code at the top right corner
+thoughts:
+- key: w15-balzam-dawn
+  topic: Чай «Карпатський бальзам»
+  slot: dawn
+  layout: scene
+  subject: a Carpathian mountain meadow at sunrise made of soft rounded clay hills with small clay fir
+    trees, and in the foreground a large flowering oregano plant with clusters of tiny pink-purple
+    flowers, next to a small clay bowl of dried oregano leaves
+  claim: Материнка й орегано — одна рослина
+  why: Ботаніки звуть її материнкою звичайною, латиною — Origanum vulgare. Кухарі знають ту саму рослину
+    як орегано. Тож приправа до піци й трава з цього чаю — та сама рослина.
+  source: uk.wikipedia.org Материнка звичайна; en.wikipedia.org Oregano
+  card: {at: bottom}
+- key: w15-balzam-morning
+  topic: Чай «Карпатський бальзам»
+  slot: morning
+  layout: hero
+  subject: the box stands on a cream clay pedestal; around it big clay sprigs of lemon balm with small
+    white flowers, and one cute clay honey bee flying near the flowers
+  claim: Меліса названа на честь бджоли
+  why: Грецьке слово melissa означає «медоносна бджола». Білі квіти меліси вабять бджіл — звідси й імʼя
+    роду.
+  source: en.wikipedia.org Melissa officinalis
+  card: {at: top}
+- key: w15-balzam-noon
+  topic: Чай «Карпатський бальзам»
+  slot: noon
+  layout: info
+  subject: one big St John's wort leaf glowing against bright light, its surface covered with many tiny
+    translucent dots like pinholes, and a sprig with yellow five-petal flowers
+  claim: Чому листок звіробою «пробитий»
+  why: Латиною вид зветься perforatum — «пробитий». Глянь на листок проти світла, він увесь у прозорих
+    крапках. Це залозки, схожі на проколи голкою.
+  source: en.wikipedia.org Hypericum perforatum
+  card: {at: left}
+- key: w15-balzam-evening
+  topic: Чай «Карпатський бальзам»
+  slot: evening
+  layout: macro
+  subject: one single small red rowan fruit cut in half and shown hugely magnified — red skin, pale
+    yellow flesh and a tiny five-pointed star-shaped core with seeds — next to a cluster of whole glossy
+    red rowan fruits and a few serrated rowan leaves; no apples, no green fruit
+  claim: Горобина — зовсім не ягода
+  why: Науковою мовою її плід зветься яблучком, як у яблуні. Розріж його — і побачиш зірочку з камер для
+    насіння. Горобина й яблуня — родички з родини розових.
+  source: en.wikipedia.org Sorbus aucuparia
+  card: {at: top}
+- key: w15-balzam-sell
+  topic: Чай «Карпатський бальзам»
+  slot: sell
+  layout: sell
+  subject: small clay bowls with the six dried herbs of the blend arranged in a semicircle around the
+    box — mint leaves, lemon balm, yellow St John's wort flowers, pale linden blossoms, red rowan berries
+    and pink oregano flowers
+  claim: Що всередині «Карпатського бальзаму»
+  why: Мʼята, меліса, звіробій, липовий цвіт, червона горобина й материнка. 40 грамів розсипного збору,
+    без кофеїну.
+  do: Заварюй ложку збору на чашку, 5–10 хвилин
+  source: склад і спосіб заварювання в каталозі (https://lisovik.com.ua/chai-karpatskyi-balzam-40-h/)
+  card: {at: bottom}
+offer:
+  topic: Чай «Карпатський бальзам»
+  layout: offer
+  subject: a glass teapot with golden amber tea and a steaming clay cup beside the box, warm lamp light,
+    dark blue clay mountains seen through a round window behind
+  claim: Шість гірських трав у пачці
+  extra: Вага — 40 г|Трав у зборі — 6|Кофеїн — немає
+  do: Шукай пачку в шапці профілю
+  source: 'каталог 09.12.2026: LIS-CHAI-001 у наявності'
+  card: {at: bottom, dark: true}

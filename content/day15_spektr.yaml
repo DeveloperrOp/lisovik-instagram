@@ -1,0 +1,77 @@
+# Тиждень 15: Набір «Повний спектр» — спіруліна + хлорела. Подача «сім стилів однією родиною» (build_story_v13), день 6 — «під мікроскопом».
+# product: https://lisovik.com.ua/nabir-spirulina-khlorela-100-h/
+# Каталог 09.12: два окремі пакети, спіруліна й хлорела без домішок, VEGAN, без ГМО; порошок або таблетки по 100, 250 чи 500 г кожної. Факти з тижня 10 не повторювати.
+product:
+  name: Набір «Повний спектр»
+  plaque: Спіруліна + хлорела
+  price: 960
+  ref: w15_bags_spektr_LIS-486013.jpg
+  pack: two white stand-up zip pouches side by side, each with the green ЛІСОВИК emblem (a tree whose
+    trunk is a bearded old man's face) at the top, small green badges at the sides, a big green word — СПІРУЛІНА
+    on the left pouch and ХЛОРЕЛА on the right pouch — the words У ПОРОШКУ, a green photo band and 100Г
+thoughts:
+- key: w15-spektr-dawn
+  topic: Набір «Повний спектр»
+  slot: dawn
+  layout: scene
+  subject: inside a space station module, a glass photobioreactor tube glowing blue-green with rising
+    bubbles, the Earth seen through a round window behind
+  claim: Що спіруліна робила на МКС
+  why: У грудні 2017 року її відправили на космічну станцію. Там вона росла в скляному реакторі на світлі
+    й перетворювала вуглекислий газ на кисень. Працювала так само швидко, як на Землі.
+  source: esa.int Green smoothies in space
+  card: {at: bottom}
+- key: w15-spektr-morning
+  topic: Набір «Повний спектр»
+  slot: morning
+  layout: hero
+  subject: the two pouches stand side by side on glass; in front of them a glass petri dish of blue-green
+    spirulina powder and a small heap of bright blue candies
+  claim: Спіруліна, що фарбує цукерки
+  why: Її синій пігмент зветься фікоціанін. У 2013 році США дозволили екстракт спіруліни як барвник для
+    цукерок і жуйки. Синьо-зеленою спіруліну роблять разом він і хлорофіл.
+  source: govinfo.gov FR-2013-08-13 (2013-19550)
+  card: {at: top}
+- key: w15-spektr-noon
+  topic: Набір «Повний спектр»
+  slot: noon
+  layout: info
+  subject: a large round green chlorella cell with a bright chloroplast inside, and beside it a coiled
+    blue-green spirulina filament, both under a glass microscope lens
+  claim: Що спільного в хлорели й спіруліни
+  why: У клітині хлорели є хлоропласт — її «зелена фабрика». Він походить від ціанобактерій, до яких
+    належить і спіруліна. Тож у хлорелі живе далекий нащадок родичів спіруліни.
+  source: en.wikipedia.org Cyanobacteria; en.wikipedia.org Chlorella vulgaris
+  card: {at: left}
+- key: w15-spektr-evening
+  topic: Набір «Повний спектр»
+  slot: evening
+  layout: macro
+  subject: a vintage glass flask of vivid green water on a lab bench and one green drop on a glass slide,
+    seen very close
+  claim: Що означає слово «хлорела»
+  why: Грецьке «хлорос» означає «зелений», а латинське -ella робить слово зменшеним. Виходить
+    «маленька зелена». Таку назву роду дав голландець Мартінус Бейєрінк у 1890 році.
+  source: en.wikipedia.org Chlorella; en.wikipedia.org Chlorella vulgaris
+  card: {at: top}
+- key: w15-spektr-sell
+  topic: Набір «Повний спектр»
+  slot: sell
+  layout: sell
+  subject: the two pouches on a glass shelf; two glass petri dishes in front — one with blue-green
+    spirulina powder, one with deep green chlorella powder
+  claim: Дві водорості — два пакети
+  why: Спіруліна й хлорела без домішок, кожна у своєму пакеті по 100 грамів. На пакетах позначки VEGAN і
+    без ГМО.
+  do: Обери порошок або таблетки
+  source: склад у каталозі (https://lisovik.com.ua/nabir-spirulina-khlorela-100-h/)
+  card: {at: bottom}
+offer:
+  topic: Набір «Повний спектр»
+  layout: offer
+  subject: the two pouches in a dim lab at night, glass flasks glowing softly blue-green around them
+  claim: Повний спектр — порошок або таблетки
+  extra: Порошок — 100, 250 або 500 г кожної|Таблетки — 100, 250 або 500 г кожної|Пакетів у наборі — 2
+  do: Шукай набір у шапці профілю
+  source: 'каталог 09.12.2026: LIS-486013…486018 у наявності'
+  card: {at: bottom, dark: true}

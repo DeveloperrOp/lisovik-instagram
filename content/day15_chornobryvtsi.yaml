@@ -1,0 +1,78 @@
+# Тиждень 15: Чай з чорнобривців. Подача «сім стилів однією родиною» (build_story_v13), день 2 — різограф-колаж.
+# product: https://lisovik.com.ua/chai-z-chornobryvtsiv-40-h/
+# Каталог 09.12: лише квіти чорнобривців, без кофеїну, ароматизаторів і барвників; 40 г. «Родом із Мексики» вже було в тижні 14.
+product:
+  name: Чай з чорнобривців
+  plaque: Чай з чорнобривців
+  price: 170
+  ref: w15_box_chornobryvtsi_LIS-CHAI-007.jpg
+  pack: a tall cream-white cardboard tea box with a fine brown hand-drawn line pattern of mushrooms and
+    leaves, the big brown ЛІСОВИК emblem (a tree whose trunk is a bearded old man's face) in the centre,
+    the words ЧАЙ З ЧОРНОБРИВЦІВ in brown, a photo band of orange marigold flowers near the bottom, and a
+    small green band with a QR code at the top right corner
+thoughts:
+- key: w15-chornobryvtsi-dawn
+  topic: Чай з чорнобривців
+  slot: dawn
+  layout: scene
+  subject: a freshly ploughed field at sunrise, long furrows of dark soil running to the horizon, and a
+    single golden-orange marigold blooming right inside one furrow in the foreground, a big halftone sun
+  claim: Чорнобривці названі на честь пророка
+  why: Латиною рід зветься Tagetes — від етруського пророка Тагеса. За легендою, він вийшов із борозни
+    під час оранки. Таке імʼя роду дав Карл Лінней у 1753 році.
+  source: en.wikipedia.org Tages; en.wikipedia.org Tagetes
+  card: {at: bottom}
+- key: w15-chornobryvtsi-morning
+  topic: Чай з чорнобривців
+  slot: morning
+  layout: hero
+  subject: the box stands among torn paper shapes; beside it a small bowl of golden-yellow ground petal
+    powder and a few whole orange marigold flowers
+  claim: Як чорнобривці стали «шафраном»
+  why: У Грузії сушені пелюстки мелють у золотий порошок. Його звуть імеретинським шафраном. Він фарбує
+    страви в золото й входить до суміші хмелі-сунелі.
+  source: en.wikipedia.org Tagetes patula; georgia.to georgian-saffron
+  card: {at: top}
+- key: w15-chornobryvtsi-noon
+  topic: Чай з чорнобривців
+  slot: noon
+  layout: info
+  subject: a cracked egg with a deep orange yolk next to a heap of dried orange marigold petals
+  claim: Звідки в жовтка помаранчевий колір
+  why: Курка не виробляє жовтих пігментів сама, вона бере їх із корму. Пелюстки чорнобривців багаті на
+    лютеїн — жовто-помаранчевий пігмент. Тож їх додають у корм, і жовтки яскравішають.
+  source: en.wikipedia.org Tagetes erecta; en.wikipedia.org Tagetes
+  card: {at: left}
+- key: w15-chornobryvtsi-evening
+  topic: Чай з чорнобривців
+  slot: evening
+  layout: macro
+  subject: a small bowl of dark green herb paste next to boiled yellow potatoes, and a tall sprig of
+    feathery herb with tiny cream flowers, seen very close
+  claim: Родич чорнобривців, з якого роблять соус
+  why: В Андах росте уакатай — трава роду Tagetes заввишки до двох метрів. У Перу з неї готують пасту
+    для картопляної страви окопа. На ринках таку пасту звуть «чорною мʼятою».
+  source: en.wikipedia.org Tagetes minuta
+  card: {at: top}
+- key: w15-chornobryvtsi-sell
+  topic: Чай з чорнобривців
+  slot: sell
+  layout: sell
+  subject: loose dried orange marigold flowers scattered around the box and a glass cup of golden-yellow
+    tea beside it
+  claim: Що в пачці «Чаю з чорнобривців»
+  why: Лише сушені квіти, без інших трав, ароматизаторів і барвників. Настій виходить
+    золотисто-жовтий, без кофеїну. У пачці 40 грамів.
+  do: Заварюй ложку квітів на чашку, 5–10 хвилин
+  source: склад і спосіб заварювання в каталозі (https://lisovik.com.ua/chai-z-chornobryvtsiv-40-h/)
+  card: {at: bottom}
+offer:
+  topic: Чай з чорнобривців
+  layout: offer
+  subject: the box with a steaming glass cup of golden tea beside it, a dark blue paper night sky with a
+    halftone moon and small paper stars behind
+  claim: Сонячний монозбір у пачці
+  extra: Вага — 40 г|Склад — квіти чорнобривців|Кофеїн — немає
+  do: Шукай пачку в шапці профілю
+  source: 'каталог 09.12.2026: LIS-CHAI-007 у наявності'
+  card: {at: bottom, dark: true, y: 220}

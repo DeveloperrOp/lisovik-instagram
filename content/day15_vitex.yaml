@@ -1,0 +1,79 @@
+# Тиждень 15: Вітекс, екстракт 10:1. Подача «сім стилів однією родиною» (build_story_v13), день 3 — ботанічна гравюра.
+# product: https://lisovik.com.ua/viteks-ekstrakt-101-kapsuly-60-sht-po-06-h/
+# Каталог 09.12: екстракт плодів вітексу священного 10:1 + оболонка HPMC, капсула 0,6 г, 60 і 120 шт. Лише ботаніка: ні слова про цикл, гормони й «цнотливість».
+product:
+  name: Вітекс, екстракт 10:1
+  plaque: Вітекс, екстракт 10:1
+  price: 390
+  ref: w15_jar_vitex_LIS-N452043.jpg
+  pack: a white plastic jar with a white screw cap and a deep purple label with a darker flower
+    pattern and narrow photo strips of lavender flowers at the sides, the white ЛІСОВИК emblem (a tree
+    whose trunk is a bearded old man's face) in the centre, small round ISO and HACCP badges at the top,
+    a small round red badge, the words ДІЄТИЧНА ДОБАВКА ВІТЕКС in white and a small line КАПСУЛИ 60 ШТ -
+    36 Г at the bottom
+thoughts:
+- key: w15-vitex-dawn
+  topic: Вітекс, екстракт 10:1
+  slot: dawn
+  layout: scene
+  subject: a hand-woven wicker basket made of thin flexible twigs standing beside a vitex shrub with tall
+    upright lavender flower spikes on a sunny Mediterranean hillside
+  claim: Вітекс названо від слова «плести»
+  why: Латинське vieo означає «плести, вʼязати». Гнучкі гілки вітексу йшли на кошики й тини. Звідси й
+    назва роду — Vitex.
+  source: en.wikipedia.org Vitex agnus-castus; gernot-katzers-spice-pages.com Vite_agn
+  card: {at: bottom}
+- key: w15-vitex-morning
+  topic: Вітекс, екстракт 10:1
+  slot: morning
+  layout: hero
+  subject: the jar stands in front of a large engraved vitex branch with tall upright lavender flower
+    spikes on young green shoots
+  claim: Вітекс цвіте на молодих пагонах
+  why: Квітки зʼявляються лише на гілках, що виросли цього року. Лавандові колоски розкриваються наприкінці
+    літа. У прохолодних краях вони чекають аж осені.
+  source: uk.wikipedia.org Вітекс священний; rhs.org.uk Vitex agnus-castus
+  card: {at: top}
+- key: w15-vitex-noon
+  topic: Вітекс, екстракт 10:1
+  slot: noon
+  layout: info
+  subject: an engraved relief map of the Mediterranean Sea and the lands east of it as far as Central
+    Asia, with one sprig of lavender vitex flower spikes laid across it
+  claim: Де вітекс росте сам, без садівника
+  why: Його природний край тягнеться від Середземномор'я до Центральної Азії. Це кущ або невелике дерево
+    заввишки до пʼяти метрів. Він любить сонце й витримує посуху.
+  source: rhs.org.uk Vitex agnus-castus; uk.wikipedia.org Вітекс священний
+  card: {at: left}
+- key: w15-vitex-evening
+  topic: Вітекс, екстракт 10:1
+  slot: evening
+  layout: macro
+  subject: dried round brown-grey vitex berries in a small wooden spoon beside a pile of black
+    peppercorns, seen very close
+  claim: Ягоди, які мололи замість перцю
+  why: Сухі плоди вітексу гострувато-гіркі на смак. Колись їх клали у страви як замінник перцю. Нині ця
+    спеція майже забута.
+  source: gernot-katzers-spice-pages.com Vite_agn
+  card: {at: top}
+- key: w15-vitex-sell
+  topic: Вітекс, екстракт 10:1
+  slot: sell
+  layout: sell
+  subject: around the jar lie an engraved sprig of lavender vitex flowers and a few dried vitex berries
+  claim: Що в капсулі вітексу
+  why: Екстракт плодів 10:1 — на нього йде вдесятеро більше сировини. Оболонка капсули рослинна, зветься
+    HPMC. Більше в складі нічого немає.
+  do: Обери банку на 60 чи на 120 капсул
+  source: склад у каталозі (https://lisovik.com.ua/viteks-ekstrakt-101-kapsuly-60-sht-po-06-h/)
+  card: {at: bottom}
+offer:
+  topic: Вітекс, екстракт 10:1
+  layout: offer
+  subject: the jar on a dark engraved night background with a moonlit vitex branch and lavender flower
+    spikes
+  claim: Вітекс у двох фасовках
+  extra: Капсул у банці — 60 або 120|Одна капсула — 0,6 г|Екстракт — 10:1
+  do: Шукай банку в шапці профілю
+  source: 'каталог 09.12.2026: LIS-N452043/N452056 у наявності'
+  card: {at: bottom, dark: true}

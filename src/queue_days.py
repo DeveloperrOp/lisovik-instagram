@@ -72,6 +72,7 @@ ORDER11 = ["ginkgo", "ginseng", "lysychka", "ivan", "cordyceps", "course",
 ORDER12 = ["shiitake", "omega", "magniy", "osnova", "lypa", "sonne", "mind"]
 ORDER13 = ["gastro", "inulin", "hepato", "nyrko", "limfo", "triich", "baza"]
 ORDER14 = ["chaga", "reishi", "cordyceps", "mane", "dzherelo", "oberig", "osnova"]
+ORDER15 = ["balzam", "chornobryvtsi", "vitex", "serenoa", "dlianoho", "spektr", "shiitake"]
 
 
 def arg(name, default=None):
@@ -107,7 +108,8 @@ def main() -> int:
         return 0
 
     slots = yaml.safe_load(DEFAULTS.read_text(encoding="utf-8"))["slots"]
-    prefix = ("day14_" if "--week14" in sys.argv else
+    prefix = ("day15_" if "--week15" in sys.argv else
+              "day14_" if "--week14" in sys.argv else
               "day13_" if "--week13" in sys.argv else
               "day12_" if "--week12" in sys.argv else
               "day11_" if "--week11" in sys.argv else
@@ -121,6 +123,7 @@ def main() -> int:
               "day3_" if "--week3" in sys.argv else
               "day2_" if "--week2" in sys.argv else "day_")
     order = (arg("--order") or ",".join(
+        ORDER15 if "--week15" in sys.argv else
         ORDER14 if "--week14" in sys.argv else
         ORDER13 if "--week13" in sys.argv else
         ORDER12 if "--week12" in sys.argv else
