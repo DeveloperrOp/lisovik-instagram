@@ -19,6 +19,7 @@
 щоб перемалювати кадр, видали його фон.
 """
 import html
+import re
 import sys
 from pathlib import Path
 
@@ -67,7 +68,8 @@ PALETTE = ("Colour palette: sage green, deep forest green and warm cream, with {
 COMMON = (" Vertical 9:16 Instagram story, crisp high-end 2026 graphic design. Absolutely "
           "no text, letters, numbers or logos anywhere, except what is printed on the "
           "product package. No people, no hands. No red-and-white spotted mushrooms, no "
-          "cannabis, no pills or capsules lying around.")
+          "cannabis, no pills or capsules lying around. Never draw a leaf that could be "
+          "mistaken for a cannabis leaf: no serrated leaflets fanning out from one point.")
 
 # Композиція кадру. Порожня зона — під скляну картку (card.at у файлі дня).
 LAYOUTS = {
@@ -111,6 +113,8 @@ def stem_of(path: Path) -> str:
     return path.stem.split("_", 1)[1]
 
 
+# 10.12 лист горобини в кадрі вийшов як лист коноплі (зубчасті листочки
+# віялом) — тому заборона стоїть у COMMON для всіх днів.
 # Листя вітексу пальчасте й схоже на коноплю — для Meta це бан. Тому у
 # вітексу малюємо лише колоски квітів, ягоди й гілки, без листя.
 EXTRA = {"vitex": " Show NO leaves at all — only bare twigs, lavender flower spikes and "
@@ -132,7 +136,8 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;
  font-family:'Inter',sans-serif;color:#1d3324}
 .bg{position:absolute;inset:0;background:url('@BG@') center/cover}
 .card{position:absolute;padding:34px 42px 34px;border-radius:38px;
- background:rgba(248,250,246,.48);
+ /* Ревʼю 10.12 двічі: крізь скло .48 під текстом проступали сірі розводи. */
+ background:rgba(248,250,246,.62);
  backdrop-filter:blur(26px) saturate(1.15);-webkit-backdrop-filter:blur(26px) saturate(1.15);
  border:1.5px solid rgba(255,255,255,.75);
  box-shadow:0 26px 64px rgba(30,52,38,.22), inset 0 1px 0 rgba(255,255,255,.8)}
@@ -146,7 +151,10 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;
 h1{font-weight:800;font-size:58px;line-height:1.08;letter-spacing:-1.4px;margin:20px 0 16px}
 p{font-size:35px;line-height:1.36;font-weight:500;color:#26402e}
 .dark p{color:#e9e4d6}
-.do{margin-top:22px;font-size:31px;font-weight:700;color:@ACC@;display:flex;gap:12px}
+/* Ревʼю 10.12: помаранчевий рядок на світлому склі читався погано —
+   текст темний, кольором дня лише стрілка. */
+.do{margin-top:22px;font-size:31px;font-weight:700;color:#24402e;display:flex;gap:12px}
+.do i{font-style:normal;color:@ACC@}
 .dark .do{color:#f6d9a8}
 ul{list-style:none;margin-top:4px}
 li{font-size:35px;font-weight:500;padding:14px 0;border-top:1px solid rgba(29,51,36,.15);
@@ -167,6 +175,12 @@ PLACES = {
 }
 
 
+def nb(x: str) -> str:
+    """Тире не переноситься на початок рядка: «край / — від» читалось погано."""
+    # І число не відривається від слова: «у 1753 / році» виглядало зламаним.
+    return re.sub(r"(\d) ", "\\1\u00a0", flat(x).replace(" — ", "\u00a0— "))
+
+
 def card_html(p: dict, t: dict, acc: str) -> str:
     c = t.get("card") or {}
     at = c.get("at", "bottom")
@@ -179,9 +193,9 @@ def card_html(p: dict, t: dict, acc: str) -> str:
     e = html.escape
     out = [f"<div class='{cls}' style='{style}'>",
            f"<span class=pill><i class=dot></i>{e(p['plaque'])}</span>",
-           f"<h1>{e(t['claim'])}</h1>"]
+           f"<h1>{e(nb(t['claim']))}</h1>"]
     if t.get("why"):
-        out.append(f"<p>{e(flat(t['why']))}</p>")
+        out.append(f"<p>{e(nb(t['why']))}</p>")
     if t.get("extra"):
         rows = []
         for x in t["extra"].split("|"):
@@ -189,7 +203,7 @@ def card_html(p: dict, t: dict, acc: str) -> str:
             rows.append(f"<li><span>{e(k)}</span><b>{e(v)}</b></li>")
         out.append("<ul>" + "".join(rows) + "</ul>")
     if t.get("do"):
-        out.append(f"<div class=do>→ {e(t['do'])}</div>")
+        out.append(f"<div class=do><i>→</i> {e(nb(t['do']))}</div>")
     return "".join(out) + "</div>"
 
 

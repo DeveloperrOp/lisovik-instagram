@@ -20,7 +20,7 @@ thoughts:
     flowers, next to a small clay bowl of dried oregano leaves
   claim: Материнка й орегано — одна рослина
   why: Ботаніки звуть її материнкою звичайною, латиною — Origanum vulgare. Кухарі знають ту саму рослину
-    як орегано. Тож приправа до піци й трава з цього чаю — та сама рослина.
+    як орегано. Тож приправа до піци й трава з цього чаю — одне й те саме.
   source: uk.wikipedia.org Материнка звичайна; en.wikipedia.org Oregano
   card: {at: bottom}
 - key: w15-balzam-morning
@@ -41,7 +41,7 @@ thoughts:
   subject: one big St John's wort leaf glowing against bright light, its surface covered with many tiny
     translucent dots like pinholes, and a sprig with yellow five-petal flowers
   claim: Чому листок звіробою «пробитий»
-  why: Латиною вид зветься perforatum — «пробитий». Глянь на листок проти світла, він увесь у прозорих
+  why: Його видова назва латиною — perforatum, тобто «пробитий». Глянь на листок проти світла, він увесь у прозорих
     крапках. Це залозки, схожі на проколи голкою.
   source: en.wikipedia.org Hypericum perforatum
   card: {at: left}
@@ -51,7 +51,7 @@ thoughts:
   layout: macro
   subject: one single small red rowan fruit cut in half and shown hugely magnified — red skin, pale
     yellow flesh and a tiny five-pointed star-shaped core with seeds — next to a cluster of whole glossy
-    red rowan fruits and a few serrated rowan leaves; no apples, no green fruit
+    red rowan fruits on a bare twig; no leaves at all, no apples, no green fruit
   claim: Горобина — зовсім не ягода
   why: Науковою мовою її плід зветься яблучком, як у яблуні. Розріж його — і побачиш зірочку з камер для
     насіння. Горобина й яблуня — родички з родини розових.
@@ -67,7 +67,7 @@ thoughts:
   claim: Що всередині «Карпатського бальзаму»
   why: Мʼята, меліса, звіробій, липовий цвіт, червона горобина й материнка. 40 грамів розсипного збору,
     без кофеїну.
-  do: Заварюй ложку збору на чашку, 5–10 хвилин
+  do: Заварюй чайну ложку на чашку, 5–10 хвилин
   source: склад і спосіб заварювання в каталозі (https://lisovik.com.ua/chai-karpatskyi-balzam-40-h/)
   card: {at: bottom}
 offer:
@@ -75,7 +75,7 @@ offer:
   layout: offer
   subject: a glass teapot with golden amber tea and a steaming clay cup beside the box, warm lamp light,
     dark blue clay mountains seen through a round window behind
-  claim: Шість гірських трав у пачці
+  claim: Шість трав, одна пачка
   extra: Вага — 40 г|Трав у зборі — 6|Кофеїн — немає
   do: Шукай пачку в шапці профілю
   source: 'каталог 09.12.2026: LIS-CHAI-001 у наявності'

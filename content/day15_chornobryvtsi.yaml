@@ -16,9 +16,10 @@ thoughts:
   slot: dawn
   layout: scene
   subject: a freshly ploughed field at sunrise, long furrows of dark soil running to the horizon, and a
-    single golden-orange marigold blooming right inside one furrow in the foreground, a big halftone sun
-  claim: Чорнобривці названі на честь пророка
-  why: Латиною рід зветься Tagetes — від етруського пророка Тагеса. За легендою, він вийшов із борозни
+    single fully double, ruffled, pom-pom-shaped orange marigold (Tagetes) blooming right inside one
+    furrow in the foreground — a dense ball of crinkled petals, not a daisy — and a big halftone sun
+  claim: Латинське імʼя чорнобривців — від пророка
+  why: Рід Tagetes назвали на честь етруського пророка Тагеса. За легендою, він вийшов із борозни
     під час оранки. Таке імʼя роду дав Карл Лінней у 1753 році.
   source: en.wikipedia.org Tages; en.wikipedia.org Tagetes
   card: {at: bottom}
@@ -37,7 +38,8 @@ thoughts:
   topic: Чай з чорнобривців
   slot: noon
   layout: info
-  subject: a cracked egg with a deep orange yolk next to a heap of dried orange marigold petals
+  subject: a white ceramic egg cup holding an opened boiled egg with a bright orange yolk, a fried egg
+    with an orange yolk on a small plate, and a heap of dried orange marigold petals
   claim: Звідки в жовтка помаранчевий колір
   why: Курка не виробляє жовтих пігментів сама, вона бере їх із корму. Пелюстки чорнобривців багаті на
     лютеїн — жовто-помаранчевий пігмент. Тож їх додають у корм, і жовтки яскравішають.
@@ -61,9 +63,9 @@ thoughts:
   subject: loose dried orange marigold flowers scattered around the box and a glass cup of golden-yellow
     tea beside it
   claim: Що в пачці «Чаю з чорнобривців»
-  why: Лише сушені квіти, без інших трав, ароматизаторів і барвників. Настій виходить
+  why: Лише сушені квіти — без ароматизаторів і барвників. Настій виходить
     золотисто-жовтий, без кофеїну. У пачці 40 грамів.
-  do: Заварюй ложку квітів на чашку, 5–10 хвилин
+  do: Заварюй чайну ложку квітів на чашку, 5–10 хвилин
   source: склад і спосіб заварювання в каталозі (https://lisovik.com.ua/chai-z-chornobryvtsiv-40-h/)
   card: {at: bottom}
 offer:
@@ -71,8 +73,8 @@ offer:
   layout: offer
   subject: the box with a steaming glass cup of golden tea beside it, a dark blue paper night sky with a
     halftone moon and small paper stars behind
-  claim: Сонячний монозбір у пачці
-  extra: Вага — 40 г|Склад — квіти чорнобривців|Кофеїн — немає
+  claim: Тільки квіти, одна пачка
+  extra: Вага — 40 г|Ароматизатори — немає|Кофеїн — немає
   do: Шукай пачку в шапці профілю
   source: 'каталог 09.12.2026: LIS-CHAI-007 у наявності'
   card: {at: bottom, dark: true, y: 220}

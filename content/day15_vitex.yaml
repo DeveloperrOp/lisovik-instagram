@@ -18,11 +18,11 @@ thoughts:
   layout: scene
   subject: a hand-woven wicker basket made of thin flexible twigs standing beside a vitex shrub with tall
     upright lavender flower spikes on a sunny Mediterranean hillside
-  claim: Вітекс названо від слова «плести»
-  why: Латинське vieo означає «плести, вʼязати». Гнучкі гілки вітексу йшли на кошики й тини. Звідси й
-    назва роду — Vitex.
+  claim: Звідки в назві вітексу кошики
+  why: Найімовірніше, Vitex походить від латинського vieo — «плести, вʼязати». Гнучкі гілки куща здавна
+    йшли на кошики й тини. Тож рослина носить імʼя свого ремесла.
   source: en.wikipedia.org Vitex agnus-castus; gernot-katzers-spice-pages.com Vite_agn
-  card: {at: bottom}
+  card: {at: bottom, y: 380}
 - key: w15-vitex-morning
   topic: Вітекс, екстракт 10:1
   slot: morning
@@ -30,20 +30,21 @@ thoughts:
   subject: the jar stands in front of a large engraved vitex branch with tall upright lavender flower
     spikes on young green shoots
   claim: Вітекс цвіте на молодих пагонах
-  why: Квітки зʼявляються лише на гілках, що виросли цього року. Лавандові колоски розкриваються наприкінці
-    літа. У прохолодних краях вони чекають аж осені.
-  source: uk.wikipedia.org Вітекс священний; rhs.org.uk Vitex agnus-castus
+  why: Квітки зʼявляються лише на гілках, що виросли цього року. Тож навесні кущ можна сміливо
+    обрізати — того ж літа він знову зацвіте.
+  source: plants.ces.ncsu.edu vitex-agnus-castus («pruning can be done in early spring as flowering occurs on new wood»)
   card: {at: top}
 - key: w15-vitex-noon
   topic: Вітекс, екстракт 10:1
   slot: noon
   layout: info
-  subject: an engraved relief map of the Mediterranean Sea and the lands east of it as far as Central
-    Asia, with one sprig of lavender vitex flower spikes laid across it
-  claim: Де вітекс росте сам, без садівника
-  why: Його природний край тягнеться від Середземномор'я до Центральної Азії. Це кущ або невелике дерево
-    заввишки до пʼяти метрів. Він любить сонце й витримує посуху.
-  source: rhs.org.uk Vitex agnus-castus; uk.wikipedia.org Вітекс священний
+  subject: a large engraved globe turned to show Europe, Africa and Asia (no Americas visible), the
+    tropical belt around the equator shaded in deep green, and one sprig of lavender vitex flower spikes
+    with dark berries resting over the Mediterranean, north of that belt
+  claim: Майже всі його родичі — з тропіків
+  why: У роді Vitex близько двохсот видів, і їхній дім — тропіки й субтропіки. Вітекс священний — один
+    із небагатьох, що живе за цими межами. Його край — від Середземноморʼя до Центральної Азії.
+  source: en.wikipedia.org Vitex («native throughout the tropics and subtropics», ~210 видів); rhs.org.uk Vitex agnus-castus
   card: {at: left}
 - key: w15-vitex-evening
   topic: Вітекс, екстракт 10:1
@@ -62,16 +63,17 @@ thoughts:
   layout: sell
   subject: around the jar lie an engraved sprig of lavender vitex flowers and a few dried vitex berries
   claim: Що в капсулі вітексу
-  why: Екстракт плодів 10:1 — на нього йде вдесятеро більше сировини. Оболонка капсули рослинна, зветься
-    HPMC. Більше в складі нічого немає.
+  why: Позначка 10:1 означає, що з десяти частин сухих плодів виходить одна частина екстракту. Оболонка
+    капсули рослинна, зветься HPMC. Більше в складі нічого немає.
   do: Обери банку на 60 чи на 120 капсул
   source: склад у каталозі (https://lisovik.com.ua/viteks-ekstrakt-101-kapsuly-60-sht-po-06-h/)
   card: {at: bottom}
 offer:
   topic: Вітекс, екстракт 10:1
   layout: offer
-  subject: the jar on a dark engraved night background with a moonlit vitex branch and lavender flower
-    spikes
+  subject: exactly ONE real photographic jar with a bright white plastic cap (not drawn, not engraved,
+    not cream) on a dark forest-green engraved evening background with fine hatching, and
+    a few bare twigs with lavender flower spikes and dark berries — no moon, no leaves, no second jar
   claim: Вітекс у двох фасовках
   extra: Капсул у банці — 60 або 120|Одна капсула — 0,6 г|Екстракт — 10:1
   do: Шукай банку в шапці профілю
