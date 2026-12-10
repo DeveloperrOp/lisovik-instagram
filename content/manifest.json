@@ -8107,10 +8107,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-sell.jpg",
    "slot_start": "2026-12-10T19:00:00+02:00",
    "slot_end": "2026-12-10T19:55:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-10T19:05:41.791679+02:00",
+   "ig_media_id": "18120923987329964",
+   "error": null,
+   "fb_story_id": "29500509159587654"
   },
   {
    "id": "1210-balzam-night",
