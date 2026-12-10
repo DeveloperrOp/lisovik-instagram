@@ -8079,10 +8079,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1210-balzam-noon.jpg",
    "slot_start": "2026-12-10T12:00:00+02:00",
    "slot_end": "2026-12-10T17:45:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-10T12:00:06.749300+02:00",
+   "ig_media_id": "18138631390674341",
+   "error": null,
+   "fb_story_id": "3515838358590673"
   },
   {
    "id": "1210-balzam-evening",
