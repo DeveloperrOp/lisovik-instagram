@@ -8191,10 +8191,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1211-chornobryvtsi-sell.jpg",
    "slot_start": "2026-12-11T19:00:00+02:00",
    "slot_end": "2026-12-11T19:55:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-11T19:01:44.511107+02:00",
+   "ig_media_id": "18196227181406401",
+   "error": null,
+   "fb_story_id": "1473021677626150"
   },
   {
    "id": "1211-chornobryvtsi-night",
