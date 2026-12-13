@@ -8303,10 +8303,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1213-serenoa-dawn.jpg",
    "slot_start": "2026-12-13T07:00:00+02:00",
    "slot_end": "2026-12-13T09:45:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-13T07:07:23.666791+02:00",
+   "ig_media_id": "18028098287717781",
+   "error": null,
+   "fb_story_id": "1209575414745952"
   },
   {
    "id": "1213-serenoa-morning",
