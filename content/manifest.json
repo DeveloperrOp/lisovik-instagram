@@ -8387,11 +8387,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1214-dlianoho-dawn.jpg",
    "slot_start": "2026-12-14T07:00:00+02:00",
    "slot_end": "2026-12-14T09:45:00+02:00",
-   "status": "approved",
+   "status": "failed",
    "published_at": null,
    "ig_media_id": null,
-   "error": "Graph API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AvEmFWkkh69B48l4NFVvr8N\"}}",
-   "tries": 5
+   "error": "Graph API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A2tdGIRYzQu3ITbyKiDOLrQ\"}}",
+   "tries": 6
   },
   {
    "id": "1214-dlianoho-morning",
