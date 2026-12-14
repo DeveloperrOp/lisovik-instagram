@@ -8457,10 +8457,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1214-dlianoho-night.jpg",
    "slot_start": "2026-12-14T20:00:00+02:00",
    "slot_end": "2026-12-14T23:30:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-14T20:01:39.167429+02:00",
+   "ig_media_id": "18143837824680828",
+   "error": null,
+   "fb_story_id": "909931905510806"
   },
   {
    "id": "1215-spektr-dawn",
