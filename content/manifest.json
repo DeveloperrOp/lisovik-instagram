@@ -8390,8 +8390,8 @@
    "status": "approved",
    "published_at": null,
    "ig_media_id": null,
-   "error": "Graph API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AkeTxSifDjAyneM8vlGrPaa\"}}",
-   "tries": 3
+   "error": "Graph API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AI0lT4_R092KPGb_UZ1RcO2\"}}",
+   "tries": 4
   },
   {
    "id": "1214-dlianoho-morning",
