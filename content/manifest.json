@@ -8390,7 +8390,8 @@
    "status": "approved",
    "published_at": null,
    "ig_media_id": null,
-   "error": null
+   "error": "Graph API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"ACioR6lV2eY0IHMLuatmB-3\"}}",
+   "tries": 1
   },
   {
    "id": "1214-dlianoho-morning",
