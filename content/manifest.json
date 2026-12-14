@@ -8429,10 +8429,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1214-dlianoho-evening.jpg",
    "slot_start": "2026-12-14T18:00:00+02:00",
    "slot_end": "2026-12-14T18:55:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-14T18:00:58.334390+02:00",
+   "ig_media_id": "18063117071807049",
+   "error": null,
+   "fb_story_id": "1874032956954728"
   },
   {
    "id": "1214-dlianoho-sell",
