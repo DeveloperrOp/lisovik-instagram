@@ -8527,10 +8527,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1215-spektr-sell.jpg",
    "slot_start": "2026-12-15T19:00:00+02:00",
    "slot_end": "2026-12-15T19:55:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-15T19:01:05.098270+02:00",
+   "ig_media_id": "17895720810459225",
+   "error": null,
+   "fb_story_id": "1205239801951517"
   },
   {
    "id": "1215-spektr-night",
