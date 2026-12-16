@@ -8583,10 +8583,11 @@
    "media_url": "https://raw.githubusercontent.com/DeveloperrOp/lisovik-instagram/master/media/1216-shiitake-noon.jpg",
    "slot_start": "2026-12-16T12:00:00+02:00",
    "slot_end": "2026-12-16T17:45:00+02:00",
-   "status": "approved",
-   "published_at": null,
-   "ig_media_id": null,
-   "error": null
+   "status": "published",
+   "published_at": "2026-12-16T12:07:46.764125+02:00",
+   "ig_media_id": "17988228989900643",
+   "error": null,
+   "fb_story_id": "3681446382023884"
   },
   {
    "id": "1216-shiitake-evening",
